@@ -1,6 +1,6 @@
 # llama.cpp iPhone app: an iOS client for llama-server
 
-Vanta is an iPhone and iPad app that works as a client for **llama.cpp's `llama-server`**. Your computer runs the GGUF model with llama.cpp; Vanta connects to the server's chat API over your network and gives you a native chat app with history, PDFs and tools. You don't need Ollama or any other layer on top.
+Vanta is an iPhone and iPad app that works as a client for **llama.cpp's `llama-server`**. Your computer runs the GGUF model with llama.cpp; Vanta connects to the server's OpenAI-compatible chat API over your network and gives you a native chat app with history, PDFs and tools from your MCP servers. You don't need Ollama or any other layer on top. The same app takes your own API keys for OpenRouter, Anthropic or DeepSeek, and runs GGUF and MLX models offline on the phone.
 
 ## Let Vanta set it up
 
@@ -48,6 +48,15 @@ On a real iPhone, `localhost` means the phone itself, so always use your compute
 5. Create a model preset: choose the loaded model from the list.
 6. Start a chat.
 
+## See which model llama-server runs
+
+Since version 3.1.3, Vanta shows the model your llama-server has loaded. Open **Settings → Providers**, tap your llama.cpp server, and under **Server** tap **Models on this server**.
+
+- **One model (`-m`).** The page shows it and nothing to tap: llama-server runs the model it started with, so to change or unload it, restart llama-server.
+- **Router mode.** When one llama-server serves several models, the page lists them, and you can **Load** or **Unload** each from your phone. llama-server sets the context size when it starts (`-c`).
+
+llama-server refuses a prompt longer than its context instead of cutting it. Vanta reads that size, counts your chat against it, and if a prompt is still refused for length, summarizes older messages and sends once more (with automatic summaries on). Downloading new models from the phone works with [Ollama](https://vantaclient.app/docs/ollama-models/) and [LM Studio 0.4 or later](https://vantaclient.app/docs/lm-studio-models/).
+
 ## Common problems
 
 | Symptom | Fix |
@@ -60,6 +69,8 @@ On a real iPhone, `localhost` means the phone itself, so always use your compute
 ## What works
 
 Streaming works. Tool calling works with models whose chat template supports it, so MCP tools and web search are available. Image input is experimental in llama.cpp and needs a multimodal projector (`--mmproj`). Vanta adds the rest on the phone: PDFs, memory, group chats, and switching to an on-device model when you're offline.
+
+Started `llama-server` with `--api-key`? Vanta sends it as a bearer token: [servers behind an API key](https://vantaclient.app/docs/server-api-key/). Behind a self-signed certificate: [trust it on the iPhone](https://vantaclient.app/docs/self-signed-certificate/).
 
 Your conversations stay on your iPhone or iPad, whichever model answers: Vanta has no servers and no account, and requests go straight to the address you entered. Stuck? Write to the developer at [ezel964@icloud.com](mailto:ezel964@icloud.com) or use **Settings → About → Contact developer**.
 

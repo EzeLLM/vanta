@@ -1,6 +1,6 @@
 # Jan iPhone app: connect to Jan's Local API Server from iOS
 
-Vanta is an iPhone and iPad app that connects to **Jan's Local API Server**. Jan runs the model on your Mac or PC; Vanta talks to it over your network and gives you a native chat app with history, PDFs and tools.
+Vanta is an iPhone and iPad app that connects to **Jan's Local API Server**, its OpenAI-compatible API. Jan runs the model on your Mac or PC; Vanta talks to it over your network and gives you a native chat app with history, PDFs and tools from your MCP servers. The same app takes your own API keys for OpenRouter, Anthropic or Gemini, and runs GGUF and MLX models offline on the phone.
 
 ## Let Vanta set it up
 

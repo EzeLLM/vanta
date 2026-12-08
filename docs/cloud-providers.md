@@ -1,6 +1,6 @@
 # Use your own API key on iPhone: OpenRouter and compatible cloud APIs
 
-Vanta can connect to OpenRouter or another provider that exposes an OpenAI-compatible chat API. You supply the endpoint and your API key. The provider runs the model and handles API billing; Vanta sends requests directly to the endpoint you select.
+Vanta can connect to OpenRouter or another provider that exposes a compatible chat API. You supply the endpoint and your API key. The provider runs the model and handles API billing; Vanta sends requests directly to the endpoint you select. With that key the same app uses tools from your MCP servers and reads your PDFs and photos, and it also chats with the model on your Mac or PC or a GGUF or MLX model on the phone. [Bring your own API key](https://vantaclient.app/bring-your-own-api-key/) lists the providers that are ready to pick.
 
 ## Use OpenRouter
 

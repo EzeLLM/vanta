@@ -1,6 +1,6 @@
-# DeepSeek API iPhone app: use your own DeepSeek key on iOS
+# DeepSeek API key iPhone app: use your own DeepSeek key on iOS, one purchase, no subscription
 
-Vanta is an iPhone and iPad app that works with **your own DeepSeek API key**. Chat with DeepSeek's models in the same app as your own server, on-device models and Apple Intelligence. DeepSeek bills your account directly, with no Vanta subscription.
+Vanta is an iPhone and iPad app that works with **your own DeepSeek API key**, and you buy it once: no subscription and no Vanta account. DeepSeek bills your account directly. In the same app DeepSeek models can use tools from your MCP servers and read your PDFs (and photos, on `deepseek-flash`), next to other keys such as OpenRouter or Gemini, the model on your Mac or PC through Ollama or LM Studio, and GGUF and MLX models on the phone.
 
 ## Settings at a glance
 

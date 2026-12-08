@@ -1,6 +1,6 @@
-# LocalAI iPhone app: an iOS client for LocalAI in Docker
+# LocalAI iPhone and iPad app: an iOS client for LocalAI in Docker or on your NAS
 
-Vanta is an iPhone and iPad app that works as a client for **LocalAI**. LocalAI runs models on your computer, server or NAS, often in Docker. Vanta connects to its chat API and gives you a native mobile chat app with history, PDFs and tools.
+Vanta is an iPhone and iPad app that works as a client for **LocalAI** and its OpenAI-compatible API. LocalAI runs models on your computer, server or NAS, often in Docker. Vanta sends each request from your phone straight to it, with no Vanta server, no account and no analytics in between, and keeps your chats on the iPhone ([privacy](https://vantaclient.app/privacy/)). The same app answers about your PDFs (text is extracted and searched on the phone), sends photos to vision models, uses tools from your MCP servers, takes your own API keys for OpenRouter or Anthropic, and runs GGUF and MLX models offline on the phone.
 
 ## Settings at a glance
 

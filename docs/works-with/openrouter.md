@@ -1,6 +1,6 @@
 # OpenRouter iPhone app: use your OpenRouter API key on iOS, including free models
 
-Vanta is an iPhone and iPad app with **OpenRouter built in**. Paste your OpenRouter key and you can chat with the models OpenRouter offers, including its free model variants. They sit next to your own server, on-device GGUF and MLX models and Apple Intelligence, in one app you buy once.
+Vanta is an iPhone and iPad app with **OpenRouter built in**. Paste your OpenRouter key and you can chat with the models OpenRouter offers, including its free model variants. Models that support tool calls use tools from your MCP servers, vision models read your photos, and any of them can answer about your PDFs. They sit next to other keys such as Anthropic or DeepSeek, the model on your Mac or PC through Ollama or LM Studio, on-device GGUF and MLX models and Apple Intelligence, in one app you buy once.
 
 ## Settings at a glance
 
@@ -25,6 +25,8 @@ OpenRouter offers `:free` variants of some models at no cost. Its limits are 20 
 ## What works
 
 Streaming works with every model. Tool calling works on models that support it, so MCP tools and web search are available with those. Multimodal models accept images.
+
+Want a spending cap for the phone? Make a separate key with a credit limit on OpenRouter: [OpenRouter key with a credit limit](https://vantaclient.app/docs/openrouter-credit-limit/).
 
 Your conversations stay on your iPhone or iPad, whichever model answers: Vanta has no servers and no account, and requests go straight to the address you entered. Stuck? Write to the developer at [ezel964@icloud.com](mailto:ezel964@icloud.com) or use **Settings → About → Contact developer**.
 

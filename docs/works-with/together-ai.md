@@ -1,6 +1,6 @@
 # Together AI iPhone app: use your Together AI key on iOS
 
-Vanta is an iPhone and iPad app that works with **your own Together AI key**. Together's open models become one more source in the same app as your server, on-device models and Apple Intelligence.
+Vanta is an iPhone and iPad app that works with **your own Together AI key**. Together's open models can use tools from your MCP servers and read your PDFs and, on vision models, photos, in the same app as other keys such as OpenRouter or Gemini, the model on your Mac or PC through Ollama or LM Studio, GGUF and MLX models on the phone and Apple Intelligence.
 
 ## Settings at a glance
 

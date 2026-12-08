@@ -1,6 +1,6 @@
 # Hugging Face TGI iPhone app: an iPad and iPhone client for Text Generation Inference
 
-Vanta is an iPhone and iPad app that connects to **Hugging Face Text Generation Inference (TGI)** through its chat API. It suits teams that already run TGI internally and want a native mobile client with history, PDFs and tools.
+Vanta is an iPhone and iPad app that connects to **Hugging Face Text Generation Inference (TGI)** through its OpenAI-compatible chat API. It suits teams that already run TGI internally and want a native mobile client with history, PDFs, photos for vision-language models and tools from your MCP servers. The same app takes your own API keys for OpenRouter or Anthropic, talks to Ollama or LM Studio, and runs GGUF and MLX models offline on the phone.
 
 ## Settings at a glance
 

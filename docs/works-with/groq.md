@@ -1,6 +1,6 @@
 # Groq iPhone app: use your Groq API key on iOS with no subscription
 
-Vanta is an iPhone and iPad app that works with **your own Groq API key**. Groq's fast inference becomes one more model source in the same app as your own server, on-device models and Apple Intelligence. No subscription, and Groq bills its own usage.
+Vanta is an iPhone and iPad app that works with **your own Groq API key**. No subscription, and Groq bills its own usage. Groq models can use tools from your MCP servers and read your PDFs and, on vision models, photos, in the same app as other keys such as OpenRouter or DeepSeek, the model on your Mac or PC through Ollama or LM Studio, GGUF and MLX models on the phone and Apple Intelligence.
 
 ## Settings at a glance
 

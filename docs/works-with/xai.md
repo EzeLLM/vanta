@@ -1,6 +1,6 @@
 # Grok API iPhone app: use your own xAI key on iOS
 
-Vanta is an iPhone and iPad app that works with **your own xAI key**, so you can chat with Grok models next to your own server, on-device models and Apple Intelligence.
+Vanta is an iPhone and iPad app that works with **your own xAI key**, so you can chat with Grok models. Grok models can use tools from your MCP servers and read your PDFs and, on some models, photos, in the same app as other keys such as OpenRouter or Anthropic, the model on your Mac or PC through Ollama or LM Studio, GGUF and MLX models on the phone and Apple Intelligence.
 
 ## Settings at a glance
 

@@ -1,6 +1,6 @@
 # Docker Model Runner iPhone app: chat with Docker's local models from iOS
 
-Vanta is an iPhone and iPad app that connects to **Docker Model Runner**, Docker's built-in way to run models. Docker runs the model on your computer; Vanta is the native chat app for it, with history, PDFs and tools.
+Vanta is an iPhone and iPad app that connects to **Docker Model Runner**, Docker's built-in way to run models, through its OpenAI-compatible API. Docker runs the model on your computer; Vanta is the native chat app for it, with history, PDFs, photos for multimodal models and tools from your MCP servers. The same app takes your own API keys for OpenRouter, Anthropic or Gemini, and runs GGUF and MLX models offline on the phone.
 
 ## Let Vanta set it up
 

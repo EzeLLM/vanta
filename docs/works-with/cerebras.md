@@ -1,6 +1,6 @@
 # Cerebras API iPhone app: use your Cerebras key on iOS
 
-Vanta is an iPhone and iPad app that works with **your own Cerebras key**, for very fast inference next to your own server, on-device models and Apple Intelligence.
+Vanta is an iPhone and iPad app that works with **your own Cerebras key**, for very fast inference. In the same app, Cerebras models can use tools from your MCP servers and answer about your PDFs, next to other keys such as OpenRouter or Groq, the model on your Mac or PC through Ollama or LM Studio, GGUF and MLX models on the phone and Apple Intelligence.
 
 ## Settings at a glance
 

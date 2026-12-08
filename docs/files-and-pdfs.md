@@ -1,6 +1,6 @@
-# Chat with PDFs and images on iPhone, privately
+# Chat with PDFs and photos on iPhone, privately, with your own model or API key
 
-Vanta can use extracted PDF text as conversation context and send images to a compatible vision model. Choose the model before attaching the file: its context size and capabilities determine what the request can include.
+**Vanta** is an iPhone and iPad app that answers questions about your PDFs with the model you choose: a GGUF or MLX model on the phone, the model on your Mac or PC through Ollama or LM Studio, or a cloud model through your own API key for DeepSeek, Groq, OpenRouter or Anthropic. Vanta extracts the PDF's text on your device, and your conversations stay there; with a model on the phone and no remote embeddings, the document is not sent anywhere. Photos and screenshots go to a compatible vision model. The same app uses tools from your MCP servers, and you buy it once, with no subscription. Choose the model before attaching the file: its context size and capabilities determine what the request can include.
 
 ## Ask about a PDF
 
@@ -33,7 +33,7 @@ Embeddings can help match document passages by meaning. A configured remote embe
 
 Local extraction does not mean a remote answer is local. A remote chat model receives the document text or retrieved passages included in its request. A remote vision model receives the image input. Selected MLX vision models process supported images on-device.
 
-For sensitive documents, check the model, embeddings and tools together. Read [privacy and data flow](https://vantaclient.app/privacy/) before attaching them.
+For sensitive documents, check the model, embeddings and tools together. Read [privacy and data flow](https://vantaclient.app/privacy/) before attaching them. Fully offline, with nothing uploaded: [PDFs offline](https://vantaclient.app/docs/pdf-offline/) and [photos with an on-device vision model](https://vantaclient.app/docs/vision-on-device/). Comparing apps: [PDFs and photos offline, compared](https://vantaclient.app/compare/offline-document-apps/).
 
 If ingestion fails, note the file size, page count and error message. If an answer misses a passage, try a direct question about that passage. [Support](https://vantaclient.app/support/) can help with a reproducible, redacted example.
 

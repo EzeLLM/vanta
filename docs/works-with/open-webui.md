@@ -1,6 +1,8 @@
 # Open WebUI iPhone app: use your Open WebUI server from a native iOS client
 
-Vanta is an iPhone and iPad app that can use **Open WebUI** as its backend. Open WebUI exposes the models it serves (Ollama, connected providers, workspace models) through a chat API. Vanta connects to it with your API key and gives you a native app instead of a Safari tab. You can also point Vanta at the model server behind Open WebUI directly.
+Vanta is a native iPhone and iPad app for your **Open WebUI** server, instead of the Safari web app. Open WebUI exposes the models it serves (Ollama, connected providers, workspace models) through an OpenAI-compatible chat API; Vanta connects to it with your API key, or straight to the model server behind it. The same app answers about your PDFs, sends photos to vision models, uses tools from your MCP servers, takes your own API keys for OpenRouter or Anthropic, and runs GGUF and MLX models offline on the phone.
+
+If your setup is built around Open WebUI's shared accounts, server-side history and SSO, [Conduit](https://vantaclient.app/compare/conduit/) is a native client made for that; Vanta talks to Open WebUI's chat API and also runs models on the phone itself.
 
 ## Settings at a glance
 

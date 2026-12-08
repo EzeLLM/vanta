@@ -49,6 +49,10 @@ curl http://192.168.1.10:11434/v1/models
 
 A JSON model list confirms the API is reachable from the device running the check. It does not prove your phone can reach it; check the saved provider from Vanta too.
 
+## Chats fit the size Ollama runs
+
+Ollama runs a model at its own context size and silently cuts a prompt that is longer; in a test of Ollama 0.40.19 on 3 December 2026, that size was 4,096 tokens for every model. Since version 3.1.3, Vanta reads the size Ollama really runs the model at after a chat, and counts your conversation against the smaller of that and your preset's size. So Vanta warns you, and with automatic summaries on summarizes older messages, before Ollama would cut them. To give a model more room, raise **Context length** in the Ollama app's settings or set `OLLAMA_CONTEXT_LENGTH` where Ollama runs. To see which models are loaded, load, unload or pull one from your phone: [Manage Ollama models from iPhone](https://vantaclient.app/docs/ollama-models/).
+
 ## Common problems
 
 | Symptom | Check |
@@ -61,7 +65,7 @@ A JSON model list confirms the API is reachable from the device running the chec
 
 ## Privacy and remote access
 
-For a locally hosted model, inference takes place on your Ollama host. Ollama also offers cloud models; selecting one changes where processing happens. A blank local API key does not secure a server exposed to the internet. Use a private VPN or an authenticated HTTPS proxy for remote access.
+For a locally hosted model, inference takes place on your Ollama host. Ollama also offers cloud models; selecting one changes where processing happens. A blank local API key does not secure a server exposed to the internet. Use a private VPN or an authenticated HTTPS proxy for remote access: [Tailscale step by step](https://vantaclient.app/docs/tailscale/). On your own Wi-Fi, Vanta keeps the address on [plain http](https://vantaclient.app/docs/http-local-network/).
 
 This guide documents setup, not measured model performance. See [on-device models](https://vantaclient.app/docs/on-device/) for running directly on the phone, or [troubleshooting](https://vantaclient.app/docs/troubleshooting/) if the server connection fails.
 

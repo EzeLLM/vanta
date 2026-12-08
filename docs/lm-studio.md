@@ -2,7 +2,7 @@
 
 Choosing an app? See [Vanta for LM Studio](https://vantaclient.app/works-with/lm-studio/).
 
-Vanta can chat with a model running in LM Studio on your computer. LM Studio handles inference; your iPhone or iPad connects to its OpenAI-compatible API. This lets you use a model that does not fit on your phone.
+Vanta can chat with a model running in LM Studio on your computer. LM Studio handles inference; your iPhone or iPad chats through its OpenAI-compatible chat API. This lets you use a model that does not fit on your phone. Since 3.1.3, Vanta also reads LM Studio's own API to [manage its models](https://vantaclient.app/docs/lm-studio-models/).
 
 ## Let Vanta set it up
 
@@ -16,7 +16,7 @@ Prefer to set it up yourself? The manual steps below work too.
 
 Install LM Studio, download a chat model and load it. Open its server controls, enable **Serve on Local Network**, and start the server. Use the network address displayed by LM Studio. The usual port is `1234`; keep the port your server actually shows. LM Studio documents the [LAN setting](https://lmstudio.ai/docs/developer/core/server/serve-on-network) and [server options](https://lmstudio.ai/docs/developer/core/server/settings).
 
-Keep your computer awake. Connect the phone and computer to the same trusted network, or use a private VPN that lets the phone reach the computer. If LM Studio requires authentication, have its token ready.
+Keep your computer awake. Connect the phone and computer to the same trusted network, or use a private VPN that lets the phone reach the computer ([Tailscale step by step](https://vantaclient.app/docs/tailscale/)). Vanta keeps `http://` for a LAN address ([why](https://vantaclient.app/docs/http-local-network/)). If LM Studio requires authentication, have its token ready.
 
 ## Add the provider in Vanta
 
@@ -38,6 +38,10 @@ curl http://192.168.1.10:1234/v1/models
 ```
 
 If authentication is enabled, add the bearer token header required by your server. Use LM Studio's [model-list documentation](https://lmstudio.ai/docs/developer/openai-compat/models) to check the expected response. In Vanta, send a short message in a new chat and confirm that it completes.
+
+## Chats fit the size LM Studio runs
+
+LM Studio loads a model at its own context size and silently cuts a prompt that is longer; in a test of LM Studio 0.4.29 on 3 December 2026, a model loaded for its first chat ran at 8,192 tokens. Since version 3.1.3, Vanta reads the size LM Studio really runs the model at after a chat, and counts your conversation against the smaller of that and your preset's size. So Vanta warns you, and with automatic summaries on summarizes older messages, before LM Studio would cut them. To give a model more room, load it at a larger size from your phone: [LM Studio models from iPhone](https://vantaclient.app/docs/lm-studio-models/) also shows what is loaded, unloads models and downloads new ones.
 
 ## Common problems
 

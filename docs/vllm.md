@@ -1,6 +1,6 @@
 # vLLM iPhone app: an iOS client for your vLLM server
 
-Vanta can use a chat model served by vLLM through its OpenAI-compatible API. vLLM runs the model on your host; the phone is the client. Use a model with a supported chat template and a host with enough resources to serve it.
+**Vanta** is an iPhone and iPad app that chats with a model served by vLLM through its OpenAI-compatible chat API. vLLM runs the model on your host; the phone is the client. The same app gives that model tools from your MCP servers and your PDFs and photos, takes your own API keys for OpenRouter, Anthropic or Gemini, and runs GGUF and MLX models on the phone. Use a model with a supported chat template and a host with enough resources to serve it.
 
 ## Let Vanta set it up
 
@@ -39,6 +39,10 @@ curl http://192.168.1.10:8000/v1/models
 
 For an authenticated server, send the appropriate bearer token header. A successful list request verifies the address and access from the device making the request. Then check a basic chat inside Vanta.
 
+## See which model vLLM serves
+
+Since version 3.1.3, Vanta shows the model your vLLM server runs. Open **Settings → Providers**, tap your vLLM server, and under **Server** tap **Models on this server**. vLLM serves the model it started with, so the page has no load or unload: to change or unload the model, restart vLLM. Vanta only reads the server; it never changes it. Loading, unloading and downloading models from the phone work with [Ollama](https://vantaclient.app/docs/ollama-models/) and [LM Studio 0.4 or later](https://vantaclient.app/docs/lm-studio-models/).
+
 ## Common problems
 
 | Symptom | Check |
@@ -50,6 +54,8 @@ For an authenticated server, send the appropriate bearer token header. A success
 | Streaming stalls | The model has loaded and the proxy permits streaming responses without an early timeout. |
 
 Tools and images also require appropriate model and server support; an OpenAI-compatible API does not make every served model multimodal or tool-capable.
+
+Started vLLM with `--api-key`, or behind a self-signed certificate? See [servers behind an API key](https://vantaclient.app/docs/server-api-key/) and [self-signed certificates](https://vantaclient.app/docs/self-signed-certificate/). A model that takes minutes to start answering: [raise the request timeout](https://vantaclient.app/docs/slow-server-timeout/).
 
 For related limits, see [compatibility](https://vantaclient.app/compatibility/), [privacy](https://vantaclient.app/privacy/) and [troubleshooting](https://vantaclient.app/docs/troubleshooting/). These are documented configuration steps, not newly measured performance results.
 

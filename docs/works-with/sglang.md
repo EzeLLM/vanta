@@ -1,6 +1,6 @@
 # SGLang iPhone app: a native iOS client for your SGLang server
 
-Vanta is an iPhone and iPad app that works as a native client for **SGLang**. Your GPU server runs the model with SGLang; Vanta connects to its chat API and gives you a mobile chat app with history, PDFs, tools and group chats.
+Vanta is an iPhone and iPad app that works as a native client for **SGLang**. Your GPU server runs the model with SGLang; Vanta connects to its OpenAI-compatible chat API and gives you a mobile chat app with history, PDFs, photos for vision models, tools from your MCP servers and group chats. The same app takes your own API keys for OpenRouter or Anthropic, and runs GGUF and MLX models offline on the phone.
 
 ## Settings at a glance
 

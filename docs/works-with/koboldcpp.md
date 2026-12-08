@@ -1,6 +1,6 @@
-# KoboldCpp iPhone app: use KoboldCpp from your iPhone or iPad
+# KoboldCpp iPhone app: use KoboldCpp from iPhone or iPad with your own context size and sampler settings
 
-Vanta is an iPhone and iPad app that connects to **KoboldCpp** through its chat API. KoboldCpp runs your GGUF model on your computer; Vanta gives you a native mobile chat app for it, with history, PDFs and tools.
+Vanta is an iPhone and iPad app that connects to **KoboldCpp** through its OpenAI-compatible chat API. KoboldCpp runs your GGUF model on your computer; Vanta gives you a native mobile chat app for it, and each preset keeps its own system prompt, context length, temperature, top-p and penalties ([prompts and parameters](https://vantaclient.app/features/prompts-and-parameters/)). The same app answers about your PDFs, uses tools from your MCP servers, takes your own API keys for OpenRouter or DeepSeek, and runs GGUF and MLX models offline on the phone.
 
 ## Settings at a glance
 

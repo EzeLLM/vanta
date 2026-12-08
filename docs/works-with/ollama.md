@@ -1,6 +1,8 @@
 # Ollama iPhone app: an iOS client for your Ollama server
 
-**Vanta** is an iPhone and iPad app for your own Ollama server. Ollama runs the model on your Mac, Windows PC or Linux computer. Vanta finds it on your Wi-Fi, lists the models you've installed and gives you a native chat app with history, PDFs and tools. When the server is off or out of reach, you can switch the same chat to a model that runs on the phone.
+**Vanta** is an iPhone and iPad app for your own Ollama server, chatting through Ollama's OpenAI-compatible API. Ollama runs the model on your Mac, Windows PC or Linux computer. Vanta finds it on your Wi-Fi, shows which models are loaded, and loads, unloads or pulls models from your phone ([Ollama models](https://vantaclient.app/docs/ollama-models/)). In the same app you chat with history, PDFs, photos for vision models and tools from your MCP servers, use your own API keys for OpenRouter, Anthropic or DeepSeek, and switch the chat to a GGUF or MLX model on the phone when the server is out of reach.
+
+Vanta's interface is in English, German, French, Spanish, Italian, Polish, Russian, Brazilian Portuguese, Japanese, Korean, Simplified and Traditional Chinese, and Afrikaans, and follows your iPhone's language. Comparing it with Reins? Reins also downloads models to Ollama from the phone and is free to start, with a subscription or a lifetime unlock; Vanta is one purchase with nothing to unlock ([Vanta vs Reins](https://vantaclient.app/compare/reins/)).
 
 ## What Vanta does for Ollama
 
@@ -9,6 +11,7 @@
 - **Gets you a first model.** If Ollama has no models yet, pick Gemma 3 1B (806 MB, recommended), Llama 3.2 3B or Gemma 3 4B. Vanta downloads it onto your computer and shows the progress on your phone.
 - **Tests a real reply.** Before you save, Vanta sends one short message to the model and waits for the answer.
 - **Works with the models you already have.** Vanta lists every model installed in Ollama. Each preset keeps its own system prompt, temperature and context length.
+- **Manages Ollama's models from your phone.** New in 3.1.3: see which models are loaded, load or unload one, keep a model loaded and pull a new one. Chats count against the context size Ollama really runs. [Manage Ollama models from iPhone](https://vantaclient.app/docs/ollama-models/).
 - **Keeps your chats on your iPhone.** Vanta has no servers and no account. Requests go straight from your phone to your Ollama server.
 
 The guided setup is new in Vanta 3.1.1. Any version connects to Ollama with its address. [How the guided setup works](https://vantaclient.app/features/guided-setup/) · [Set up Ollama by hand](https://vantaclient.app/docs/ollama/)
@@ -24,11 +27,11 @@ The guided setup is new in Vanta 3.1.1. Any version connects to Ollama with its 
 | Model ID | The installed name with its tag, as `ollama list` shows it |
 | Model list | `/v1/models` |
 
-Vanta uses Ollama's compatible chat API under `/v1`, not its native `/api` path.
+Chats go through Ollama's compatible chat API under `/v1`. Since 3.1.3, Vanta also uses Ollama's own `/api` to show which models are loaded, load or unload one and pull a new one. Nothing changes on the server without a tap.
 
 ## Away from home
 
-On a real iPhone, `localhost` means the phone itself, so Vanta uses your computer's network address. Away from home, connect through Tailscale or another private VPN, or put Ollama behind an HTTPS reverse proxy with authentication. A blank API key does not protect a server that is open to the internet.
+On a real iPhone, `localhost` means the phone itself, so Vanta uses your computer's network address. Away from home, connect through [Tailscale](https://vantaclient.app/docs/tailscale/) or another private VPN, or put Ollama behind an HTTPS reverse proxy with authentication. A blank API key does not protect a server that is open to the internet.
 
 ## What works with Ollama
 

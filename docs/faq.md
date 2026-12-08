@@ -4,12 +4,12 @@
 
 Vanta is an all-in-one AI chat app for iPhone and iPad. One app works with:
 
-- cloud models through your own API keys;
-- your own server;
-- GGUF and MLX models running on the device;
+- cloud models through your own API keys (OpenRouter, Anthropic, Gemini, DeepSeek and more);
+- your own server on your Mac or PC (Ollama, LM Studio, llama.cpp, vLLM and more);
+- GGUF and MLX models running on the device, offline;
 - Apple Intelligence.
 
-It's a one-time App Store purchase by independent developer Ezel Bayraktar. [About Vanta](https://vantaclient.app/about/).
+Any of them can answer questions about your PDFs. Photos go to models that accept images, and models that call tools can use your MCP servers. The interface is in 13 languages and follows your iPhone's language. It's a one-time App Store purchase with no subscription, by independent developer Ezel Bayraktar. [About Vanta](https://vantaclient.app/about/).
 
 ## Which self-hosted servers does Vanta work with?
 
@@ -27,13 +27,21 @@ You add the server's address (its base URL) and an optional key. [See all of the
 ## Which cloud APIs can I use with my own key?
 
 - OpenRouter is built in.
-- Groq, DeepSeek, Mistral, Gemini, Together AI, Fireworks, xAI, Cerebras and other providers with a compatible chat API connect as custom endpoints.
+- Anthropic, Groq, Mistral, DeepSeek, Together AI, Gemini API, xAI, Fireworks and Cerebras are listed in **Add provider → A cloud provider** with their addresses filled in.
+- Any other provider with a compatible chat API connects with its address and key.
 
-Your provider bills you directly. Vanta takes no cut. [See the cloud setups](https://vantaclient.app/works-with/#cloud-apis).
+Keys stay in your device's Keychain, and each goes to its own provider and nowhere else. Your provider bills you directly; Vanta takes no cut and has no subscription. [Bring your own API key](https://vantaclient.app/bring-your-own-api-key/) · [Anthropic](https://vantaclient.app/works-with/anthropic/) · [See the cloud setups](https://vantaclient.app/works-with/#cloud-apis).
 
 ## Can Vanta run AI models on my iPhone without a server?
 
-Yes. Browse Hugging Face inside Vanta, download a supported GGUF or MLX model, and chat offline once it's downloaded. Selected MLX models can also see images. What fits depends on your device's memory. [Models on your iPhone](https://vantaclient.app/docs/on-device/).
+Yes. Browse Hugging Face or [ModelScope](https://vantaclient.app/docs/modelscope/) inside Vanta, download a supported GGUF or MLX model, and chat offline once it's downloaded. Selected MLX models can also see images. What fits depends on your device's memory. [Models on your iPhone](https://vantaclient.app/docs/on-device/).
+
+## Which languages is Vanta in?
+
+Vanta, the iPhone and iPad AI chat app, is in English, German, French, Spanish (Spain and Latin America), Italian, Polish, Russian, Brazilian Portuguese, Japanese, Korean, Simplified and Traditional Chinese, and Afrikaans.
+
+- The app follows your iPhone's language. To use another one just for Vanta, choose it in iOS **Settings → Apps → Vanta → Language**.
+- A model answers in any language it knows, whatever language Vanta's interface is in.
 
 ## Can I chat with Apple Intelligence?
 
@@ -69,9 +77,9 @@ On a real iPhone, `localhost` and `127.0.0.1` mean the phone itself. Use your co
 Yes:
 
 - Remote MCP servers over HTTPS work with models that support tool calling.
-- Built-in web search and Deep Search use your own Tavily key.
+- Built-in web search and Deep Research use your own Tavily key.
 
-[MCP](https://vantaclient.app/docs/mcp/) · [Web search](https://vantaclient.app/features/web-search/).
+[MCP client](https://vantaclient.app/mcp-client/) · [Web search](https://vantaclient.app/features/web-search/).
 
 ## Can several models talk in one chat?
 

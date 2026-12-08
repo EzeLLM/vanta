@@ -1,6 +1,6 @@
 # LiteLLM iPhone app: chat with your LiteLLM proxy from iOS
 
-Vanta is an iPhone and iPad app that connects to a **LiteLLM proxy**. LiteLLM sits in front of your models (local servers, cloud providers or both) behind one address and one key. Vanta is the native chat app on the other end, with history, PDFs and tools.
+Vanta is an iPhone and iPad app that connects to a **LiteLLM proxy**. LiteLLM sits in front of your models (local servers, cloud providers or both) behind one OpenAI-compatible address and one key. Vanta is the native chat app on the other end, with history, PDFs, photos for vision models and tools from your MCP servers. The same app also takes keys directly, such as OpenRouter or Anthropic, and runs GGUF and MLX models offline on the phone.
 
 ## Settings at a glance
 
@@ -40,6 +40,8 @@ On a real iPhone, `localhost` means the phone itself, so always use your compute
 ## What works
 
 Streaming works. Tools and images depend on the model behind each name; LiteLLM forwards them when the backend supports them. Vanta adds the rest on the phone: PDFs, memory, group chats, and switching to an on-device model when you're offline.
+
+How Vanta sends a master or virtual key, and other key-protected servers: [servers behind an API key](https://vantaclient.app/docs/server-api-key/).
 
 Your conversations stay on your iPhone or iPad, whichever model answers: Vanta has no servers and no account, and requests go straight to the address you entered. Stuck? Write to the developer at [ezel964@icloud.com](mailto:ezel964@icloud.com) or use **Settings → About → Contact developer**.
 
