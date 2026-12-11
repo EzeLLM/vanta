@@ -49,7 +49,7 @@ Yes, on devices that support Apple Intelligence, running iOS or iPadOS 26 or lat
 
 ## Is there a subscription?
 
-No. Vanta is a one-time purchase, with no Vanta account and no Vanta subscription. Cloud providers and other services you connect may charge for their own usage. [Pricing](https://vantaclient.app/pricing/).
+No. Vanta is a paid app you buy once, with no Vanta account and no Vanta subscription. Cloud providers and other services you connect may charge for their own usage. [Pricing](https://vantaclient.app/pricing/).
 
 ## Where are my conversations stored?
 

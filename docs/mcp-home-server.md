@@ -1,6 +1,6 @@
-# Use your MCP servers from iPhone with a model at home: HTTPS, Streamable HTTP, bearer token
+# Use your Cline or Claude Desktop MCP servers from iPhone: they need HTTPS
 
-**Vanta** is an iPhone and iPad app that uses the MCP servers you already run, such as GitHub, a filesystem server or Home Assistant, from your phone, with the model on your own computer or a cloud key: it connects to each server's **HTTPS** address over Streamable HTTP (or the older SSE), sends a bearer token or custom header you give it, and keeps that secret in the iPhone's Keychain. Servers that only run as a local `stdio` command, as in Cline or a desktop app, need to be served over HTTP first. The same app reads PDFs and runs models offline on the phone.
+Yes, they need an HTTPS address: an iPhone app can't start a local `stdio` server, so **Vanta** connects to each MCP server over **HTTPS** with Streamable HTTP or SSE, and sends the bearer token or header you give it. Vanta is an iPhone and iPad app that uses the MCP servers you already run in Cline or Claude Desktop, such as GitHub, a filesystem server or Home Assistant, from your phone, with the model on your own computer or a cloud key, and keeps each secret in the iPhone's Keychain. A server that only runs as a local `stdio` command needs to be served over HTTPS first, as below. The same app reads PDFs and runs models offline on the phone.
 
 ## 1. Put the server on an HTTPS address
 

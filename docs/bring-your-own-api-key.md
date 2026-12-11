@@ -1,6 +1,6 @@
-# Bring your own API key (BYOK) app for iPhone and iPad: OpenRouter, Anthropic, DeepSeek and more, one-time purchase
+# Bring your own API key (BYOK) app for iPhone and iPad: OpenRouter, Anthropic, DeepSeek and more, a paid app you buy once
 
-**Vanta** ("Vanta: Local AI & Self-Hosted" on the App Store) is an iPhone and iPad app where you **bring your own API key (BYOK)**: OpenRouter, Anthropic, Groq, Mistral, DeepSeek, Together AI, Gemini API, xAI, Fireworks and Cerebras are ready to pick, and any other provider with a compatible chat API connects with its address and key. It is a **one-time purchase with no subscription** and no Vanta account: your provider bills you for what you use, and Vanta takes no cut. The same app gives those models tools from your MCP servers, reads your PDFs and photos, and also chats with the model on your Mac or PC through Ollama or LM Studio, or with GGUF and MLX models offline on the phone.
+**Vanta** ("Vanta: Local AI & Self-Hosted" on the App Store) is an iPhone and iPad app where you **bring your own API key (BYOK)**: OpenRouter, Anthropic, Groq, Mistral, DeepSeek, Together AI, Gemini API, xAI, Fireworks and Cerebras are ready to pick, and any other provider with a compatible chat API connects with its address and key. It is **a paid app you buy once**, with no subscription and no Vanta account: your provider bills you for what you use, and Vanta takes no cut. The same app gives those models tools from your MCP servers, reads your PDFs and photos, and also chats with the model on your Mac or PC through Ollama or LM Studio, or with GGUF and MLX models offline on the phone.
 
 ## Which providers are ready
 
@@ -34,7 +34,7 @@ For a cloud provider, Vanta checks the connection with one short test reply befo
 
 ## Buying Vanta
 
-Vanta is a one-time purchase; the App Store shows the price for your region. There is no subscription, no in-app purchase and no Vanta account. Each provider bills its own usage directly. It needs iOS 18 or iPadOS 18 or later.
+Vanta is a paid app you buy once; the App Store shows the price for your region. There is no subscription, no in-app purchase and no Vanta account. Each provider bills its own usage directly. It needs iOS 18 or iPadOS 18 or later.
 
 Questions before you buy? Write to the developer at [ezel964@icloud.com](mailto:ezel964@icloud.com). [Set up a cloud provider step by step](https://vantaclient.app/docs/cloud-providers/).
 

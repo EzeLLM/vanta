@@ -1,6 +1,6 @@
-# Connect LM Studio to your iPad or iPhone: Serve on Local Network, port 1234
+# Use LM Studio on your Windows PC or Mac from your iPhone: Serve on Local Network, port 1234 and the firewall
 
-Choosing an app? See [Vanta for LM Studio](https://vantaclient.app/works-with/lm-studio/).
+**Vanta** is an iPhone and iPad app for LM Studio on your Windows PC or Mac: turn on **Serve on Local Network** (port `1234`), allow LM Studio through Windows Firewall on a PC, and Vanta finds LM Studio 0.4 or later on your Wi-Fi and tests a reply. The same app loads, unloads and downloads LM Studio models from your phone, and also takes your API keys, MCP tools and PDFs, and runs models offline on the phone. Choosing an app? See [Vanta for LM Studio](https://vantaclient.app/works-with/lm-studio/).
 
 Vanta can chat with a model running in LM Studio on your computer. LM Studio handles inference; your iPhone or iPad chats through its OpenAI-compatible chat API. This lets you use a model that does not fit on your phone. Since 3.1.3, Vanta also reads LM Studio's own API to [manage its models](https://vantaclient.app/docs/lm-studio-models/).
 
@@ -15,6 +15,19 @@ Prefer to set it up yourself? The manual steps below work too.
 ## Prepare LM Studio
 
 Install LM Studio, download a chat model and load it. Open its server controls, enable **Serve on Local Network**, and start the server. Use the network address displayed by LM Studio. The usual port is `1234`; keep the port your server actually shows. LM Studio documents the [LAN setting](https://lmstudio.ai/docs/developer/core/server/serve-on-network) and [server options](https://lmstudio.ai/docs/developer/core/server/settings).
+
+## Windows Firewall
+
+On a Windows PC, Windows Firewall can block the phone even when **Serve on Local Network** is on. LM Studio's documentation covers that setting but not the firewall, so these steps follow Microsoft's help page, [Risks of Allowing Apps Through Windows Firewall](https://support.microsoft.com/help/4525108); they were not tested on Windows for this guide.
+
+1. Open the **Windows Security** app and select **Firewall & network protection**.
+2. Select **Allow an app through firewall**, then **Change settings**. Windows may ask for an administrator password.
+3. Select the check box next to LM Studio, or select **Allow another app** and choose LM Studio's program.
+4. Select **OK**.
+
+Microsoft notes that allowing an app is generally safer than opening a port, because an allowed app opens its ports only when needed.
+
+## Keep the connection reachable
 
 Keep your computer awake. Connect the phone and computer to the same trusted network, or use a private VPN that lets the phone reach the computer ([Tailscale step by step](https://vantaclient.app/docs/tailscale/)). Vanta keeps `http://` for a LAN address ([why](https://vantaclient.app/docs/http-local-network/)). If LM Studio requires authentication, have its token ready.
 

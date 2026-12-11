@@ -1,8 +1,6 @@
-# Apps to run LLMs offline on iPhone and iPad (2026)
+# Apps to run LLMs offline on iPhone and iPad: Vanta, PocketPal AI, Locally AI and Private LLM (2026)
 
-**Vanta** is an iPhone and iPad app that runs GGUF and MLX models offline on the device, bought once. It downloads them from Hugging Face or ModelScope or imports your own GGUF file, recommends models that fit your device's memory, and some of its MLX models can look at photos. The same app chats with a bigger model on your Mac or PC through Ollama or LM Studio, takes your own API keys (OpenRouter, Anthropic, Gemini and others), uses tools from your MCP servers and reads PDFs.
-
-If you only want models on the phone, PocketPal AI (GGUF) and Locally AI (MLX) are free and focused on that, and Private LLM is a one-time purchase with its own engine for text models.
+**Vanta** is an iPhone and iPad app that runs GGUF and MLX models offline on the device, a paid app you buy once. It downloads them from Hugging Face or ModelScope or imports your own GGUF file, recommends models that fit your device's memory, and some of its MLX models can look at photos. The same app chats with a bigger model on your Mac or PC through Ollama or LM Studio, takes your own API keys (OpenRouter, Anthropic, Gemini and others), uses tools from your MCP servers and reads PDFs.
 
 Facts about the other apps come from their own App Store listings and websites, checked on 24 October 2026, as on each [comparison page](https://vantaclient.app/compare/). “–” means the app's own description doesn't mention it. Nothing here was benchmarked.
 
@@ -10,7 +8,7 @@ Facts about the other apps come from their own App Store listings and websites, 
 
 | App | Price | Models on the phone | Photos | Also connects to |
 | --- | --- | --- | --- | --- |
-| **Vanta** | One purchase, no subscription | GGUF and MLX from Hugging Face or ModelScope, plus GGUF import | Yes, with a vision MLX model such as Qwen3.5 4B | Your own server, cloud API keys, MCP servers, Apple Intelligence |
+| **Vanta** | Paid app, bought once; no subscription | GGUF and MLX from Hugging Face or ModelScope, plus GGUF import | Yes, with a vision MLX model such as Qwen3.5 4B | Your own server, cloud API keys, MCP servers, Apple Intelligence |
 | [PocketPal AI](https://vantaclient.app/compare/pocketpal/) | Free, with “PocketPal Plus” and paid Pals | GGUF (llama.cpp), with Hugging Face search | – | A remote llama.cpp server |
 | [Locally AI](https://vantaclient.app/compare/locally-ai/) | Free | MLX | – | LM Studio, through LM Link |
 | [Private LLM](https://vantaclient.app/compare/private-llm/) | $4.99 once, with Family Sharing | Its own engine for its tuned quantized models | No, text-only | – |
@@ -29,6 +27,8 @@ Offline means after the download: chat with a downloaded model needs no connecti
 - **Choose Locally AI if** you only use MLX models and LM Studio, and want a free app from the LM Studio team with Siri and Shortcuts.
 - **Choose Private LLM if** you want offline text chat with its tuned quantized models, and Family Sharing matters to you.
 - **Choose Vanta if** you want GGUF and MLX in one app, models that can look at photos, a fit rating for your device, ModelScope when Hugging Face won't load, and your own server, keys and MCP tools for the times a phone-sized model isn't enough.
+
+If you only want models on the phone, PocketPal AI (GGUF) and Locally AI (MLX) are free and focused on that, and Private LLM is a one-time purchase with its own engine for text models.
 
 Your conversations stay on your iPhone or iPad whichever model answers. Vanta has no server and no account.
 

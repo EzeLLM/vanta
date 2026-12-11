@@ -1,8 +1,8 @@
-# OpenAI-compatible endpoint on iPhone: custom base URL, API key and the /v1/models list
+# OpenAI-compatible endpoint on iPhone: LocalAI, LiteLLM, vLLM or any server, with a custom base URL and API key
 
-**Vanta** is an iPhone and iPad app that chats with any OpenAI-compatible endpoint you point it at: type the base URL, add a key if the server wants one, and Vanta reads the server's `/v1/models` list so you pick a model instead of typing it. The same app also takes your own cloud API keys, runs GGUF and MLX models offline on the phone, and gives a tool-capable model the tools from your MCP servers.
+**Vanta** is an iPhone and iPad app that chats with any OpenAI-compatible endpoint you point it at, such as LocalAI, LiteLLM or vLLM: type the base URL, add a key if the server wants one, and Vanta reads the server's `/v1/models` list so you pick a model instead of typing it. The same app also takes your own cloud API keys, runs GGUF and MLX models offline on the phone, and gives a tool-capable model the tools from your MCP servers.
 
-This works for vLLM, llama.cpp's `llama-server`, LiteLLM, LocalAI, SGLang, TGI, a company gateway behind a VPN, or anything else that serves the OpenAI-compatible chat API.
+This works for [vLLM](https://vantaclient.app/docs/vllm/), llama.cpp's `llama-server`, [LiteLLM](https://vantaclient.app/works-with/litellm/), [LocalAI](https://vantaclient.app/works-with/localai/), SGLang, TGI, a company gateway behind a VPN, or anything else that serves the OpenAI-compatible chat API.
 
 ## Add the endpoint
 

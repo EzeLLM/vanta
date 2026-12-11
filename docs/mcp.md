@@ -1,6 +1,6 @@
-# Connect an MCP server to Vanta on iPhone: HTTPS, Streamable HTTP or SSE, and sign-in
+# MCP client app for iPhone with a bearer token or custom header: connect a remote MCP server
 
-**Vanta** is an iPhone and iPad app that connects to remote Model Context Protocol servers and gives their tools to a compatible model: a cloud model through your own API key (Anthropic, OpenRouter, Gemini, DeepSeek), a model on your own Ollama, LM Studio or llama.cpp server, or a selected MLX model on the phone. A server can supply documentation, search, live data or actions. The tool runs at the connected server, even if your chat model runs on your phone. Choosing an app? See [MCP client for iPhone and iPad](https://vantaclient.app/mcp-client/).
+**Vanta** is an iPhone and iPad MCP client app that connects to remote Model Context Protocol servers over HTTPS, with a bearer token, a custom header or no authentication, and gives their tools to a compatible model: a cloud model through your own API key (Anthropic, OpenRouter, Gemini, DeepSeek), a model on your own Ollama, LM Studio or llama.cpp server, or a selected MLX model on the phone. A server can supply documentation, search, live data or actions. The tool runs at the connected server, even if your chat model runs on your phone. Choosing an app? See [MCP client for iPhone and iPad](https://vantaclient.app/mcp-client/).
 
 ## What you need
 

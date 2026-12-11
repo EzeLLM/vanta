@@ -1,6 +1,6 @@
-# Reach Ollama or LM Studio from your iPhone away from home: Tailscale, no open ports
+# Ollama on your iPhone away from home: do you need Tailscale?
 
-**Vanta** is an iPhone and iPad app that chats with the Ollama, LM Studio, llama.cpp or Open WebUI server at home from anywhere, through Tailscale: install Tailscale on the computer and on the iPhone, give Vanta the computer's Tailscale address, and the same provider works on your Wi-Fi, on mobile data and abroad, with no port opened on your router. The same app also takes your own API keys for when the computer is off, and runs GGUF and MLX models offline on the phone.
+Yes, your iPhone needs a private way back to the Mac; **Vanta** works with the Mac's Tailscale address exactly like its home address, with no port opened on your router. Vanta has no relay of its own: Tailscale, installed on the computer and on the iPhone, makes the connection. Give Vanta the computer's Tailscale address, and the same provider for Ollama, LM Studio, llama.cpp or Open WebUI works on your Wi-Fi, on mobile data and abroad, with no port opened on your router. The same app also takes your own API keys for when the computer is off, and runs GGUF and MLX models offline on the phone.
 
 ## Set it up once
 

@@ -1,8 +1,8 @@
-# Connect Ollama to your iPhone: OLLAMA_HOST, port 11434 and remote access
+# Use Ollama from your iPhone: Mac or Windows PC, OLLAMA_HOST, port 11434
 
-Choosing an app? See [Vanta for Ollama](https://vantaclient.app/works-with/ollama/).
+**Vanta** is an iPhone and iPad app for the Ollama on your Mac or Windows PC: turn on **Expose Ollama to the network** (or set `OLLAMA_HOST=0.0.0.0`), and Vanta finds it on your Wi-Fi and tests a reply. The same app loads, unloads and pulls Ollama models from your phone, and also takes your API keys, MCP tools and PDFs, and runs models offline on the phone.
 
-Vanta connects to Ollama through its OpenAI-compatible API. Ollama runs the model on your computer or server; Vanta sends messages from your iPhone or iPad to that server. Use a locally hosted model if you want processing to stay on that machine.
+Vanta connects to Ollama through its OpenAI-compatible API on port `11434`. Ollama runs the model on your computer or server; Vanta sends messages from your iPhone or iPad to that server. Use a locally hosted model if you want processing to stay on that machine. Choosing an app? See [Vanta for Ollama](https://vantaclient.app/works-with/ollama/).
 
 ## Let Vanta set it up
 
@@ -22,7 +22,9 @@ Ollama normally binds to loopback, which another device cannot reach. For LAN ac
 launchctl setenv OLLAMA_HOST "0.0.0.0:11434"
 ```
 
-Quit and reopen Ollama after setting it. Recent versions of the Ollama app for Mac and Windows also have an **Expose Ollama to the network** switch in their settings, which does the same without Terminal. On Linux or Windows, follow the operating-system-specific steps in the [Ollama FAQ](https://docs.ollama.com/faq). Binding to `0.0.0.0` listens on all IPv4 interfaces; restrict access with your network and firewall.
+Quit and reopen Ollama after setting it. Recent versions of the Ollama app for Mac and Windows also have an **Expose Ollama to the network** switch in their settings, which does the same without Terminal. On Linux, follow the steps in the [Ollama FAQ](https://docs.ollama.com/faq).
+
+On a Windows PC without that switch, the [Ollama FAQ](https://docs.ollama.com/faq) gives these steps: quit Ollama from the taskbar; open Settings (Windows 11) or Control Panel (Windows 10) and search for environment variables; choose **Edit environment variables for your account**; create `OLLAMA_HOST` (the FAQ's other examples use `0.0.0.0:11434`); save, and start Ollama again from the Start menu. If Windows Firewall then blocks the phone, see the firewall step in the [LM Studio guide](https://vantaclient.app/docs/lm-studio/#windows-firewall), with Ollama in place of LM Studio. These Windows steps come from Ollama's and Microsoft's documentation and were not tested on Windows for this guide. Binding to `0.0.0.0` listens on all IPv4 interfaces; restrict access with your network and firewall.
 
 Keep the phone and host on a trusted reachable network. Check the model installed on your host with `ollama list`.
 

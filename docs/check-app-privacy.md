@@ -1,6 +1,6 @@
-# How to check an iPhone AI app keeps your chats out of analytics and model training
+# Confidential notes on iPhone: an AI app where nothing leaves the phone, and how to check it
 
-**Vanta** is an iPhone and iPad AI chat app with no account, no analytics SDK, no crash-reporting service and no server of its own, so your chats are never sent to Vanta and never used by Vanta for training. You don't have to take an app's word for that: iOS's **App Privacy Report** lists every domain each app contacts, and below is what Vanta contacts and when. Run a model on the phone and the list for a chat is empty. The same app also chats with your own server and takes your own API keys, each of which you add yourself.
+With a model downloaded to the phone, **Vanta** answers with nothing sent anywhere: it works in Airplane Mode, has no account and no analytics, and iOS's App Privacy Report shows you what it contacts. Vanta is an iPhone and iPad AI chat app with no analytics SDK, no crash-reporting service and no server of its own, so your chats are never sent to Vanta and never used by Vanta for training. You don't have to take an app's word for that: iOS's **App Privacy Report** lists every domain each app contacts, and below is what Vanta contacts and when. Run a model on the phone and the list for a chat is empty. The same app also chats with your own server and takes your own API keys, each of which you add yourself.
 
 ## Check any app yourself
 

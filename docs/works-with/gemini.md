@@ -1,6 +1,8 @@
 # Gemini API iPhone app: use your own Gemini key in a third-party iOS chat app
 
-Vanta is an iPhone and iPad app that works with **your own Gemini API key** from Google AI Studio, in one app with no subscription. Gemini models can use tools from your MCP servers and read your PDFs and photos, next to other keys such as OpenRouter, Anthropic or DeepSeek, the model on your Mac or PC through Ollama or LM Studio, GGUF and MLX models on the phone and Apple Intelligence.
+Yes: a Gemini API key from Google AI Studio works in third-party iPhone chat apps. Vanta is one, a paid app bought once, and [Pal Chat](https://vantaclient.app/compare/pal-chat/), [Chatbox](https://vantaclient.app/compare/chatbox/) and [OpenChat Connect](https://vantaclient.app/compare/openchat-connect/) also take one ([compared side by side](https://vantaclient.app/compare/api-key-apps/)).
+
+In Vanta, with **your own Gemini API key** and no subscription, Gemini models can use tools from your MCP servers and read your PDFs and photos, next to other keys such as OpenRouter, Anthropic or DeepSeek, the model on your Mac or PC through Ollama or LM Studio, GGUF and MLX models on the phone and Apple Intelligence.
 
 ## Settings at a glance
 

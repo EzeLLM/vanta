@@ -1,6 +1,6 @@
-# Offline AI on an older iPhone or one without Apple Intelligence: iPhone 11, 12, 13, 14
+# No Apple Intelligence on your iPhone 14, 13 or 12? An assistant that runs on the phone, offline
 
-**Vanta** is an iPhone and iPad app that runs AI models on the phone itself, offline, on iPhones that don't get Apple Intelligence: it needs iOS 18, which runs on the iPhone XS and XR and later, and it reads your iPhone's memory to recommend only models that fit. On a 6 GB iPhone such as the iPhone 13 Pro or iPhone 14, that is Qwen3.5 2B, which also looks at photos. On a 4 GB iPhone such as the iPhone 11 or iPhone 13, the phone-sized option is a small model of about 1 GB, and the better one is a bigger model on your own computer. The same app takes your own API keys, reads PDFs and uses tools from your MCP servers.
+Yes: **Vanta** is an iPhone app that runs an AI model on the iPhone itself, offline, on iPhones without Apple Intelligence, from iOS 18; on a 6 GB iPhone such as the iPhone 14 it recommends Qwen3.5 2B. It runs on iPad too. iOS 18 runs on the iPhone XS and XR and later, and Vanta reads your iPhone's memory to recommend only models that fit; Qwen3.5 2B, also offered on the iPhone 13 Pro, looks at photos too. On a 4 GB iPhone such as the iPhone 11 or iPhone 13, the phone-sized option is a small model of about 1 GB, and the better one is a bigger model on your own computer. The same app takes your own API keys, reads PDFs and uses tools from your MCP servers.
 
 ## What your iPhone can run
 

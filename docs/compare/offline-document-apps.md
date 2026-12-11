@@ -1,6 +1,6 @@
-# Apps that answer questions about PDFs and photos offline on iPhone (2026)
+# Chat with PDFs offline on iPhone: Vanta, Noema, PocketPal AI and Private LLM compared (2026)
 
-**Vanta** is an iPhone and iPad app that answers questions about your PDFs and photos with a model running on the phone, offline and with nothing uploaded: it extracts a PDF's text on the device (with OCR for scanned pages), searches it with on-device embeddings, and reads photos with vision models such as Qwen3.5 and Qwen2.5-VL. The same app can send a question to the bigger model on your own computer or to a cloud model with your own key when you choose, and uses tools from your MCP servers. One purchase, no subscription.
+**Vanta** is an iPhone and iPad app that answers questions about your PDFs and photos with a model running on the phone, offline and with nothing uploaded: it extracts a PDF's text on the device (with OCR for scanned pages), searches it with on-device embeddings, and reads photos with vision models such as Qwen3.5 and Qwen2.5-VL. The same app can send a question to the bigger model on your own computer or to a cloud model with your own key when you choose, and uses tools from your MCP servers. A paid app you buy once, with no subscription.
 
 Noema also imports PDFs and has vision models, and Google AI Edge Gallery asks about images offline. Locally AI's listing says it can analyze images.
 

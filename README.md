@@ -31,16 +31,16 @@ Requires iOS 18 or later on iPhone or iPad.
 
 ### The model on your Mac, PC or server
 
-- [Connect Ollama to your iPhone: OLLAMA_HOST, port 11434 and remote access](docs/ollama.md)
+- [Use Ollama from your iPhone: Mac or Windows PC, OLLAMA_HOST, port 11434](docs/ollama.md)
 - [Manage Ollama models from iPhone: load, unload and pull without SSH](docs/ollama-models.md)
-- [Connect LM Studio to your iPad or iPhone: Serve on Local Network, port 1234](docs/lm-studio.md)
+- [Use LM Studio on your Windows PC or Mac from your iPhone: Serve on Local Network, port 1234 and the firewall](docs/lm-studio.md)
 - [LM Studio from iPhone: see the loaded model, switch, unload and chat](docs/lm-studio-models.md)
 - [vLLM iPhone app: an iOS client for your vLLM server](docs/vllm.md)
-- [OpenAI-compatible endpoint on iPhone: custom base URL, API key and the /v1/models list](docs/openai-compatible-endpoint.md)
+- [OpenAI-compatible endpoint on iPhone: LocalAI, LiteLLM, vLLM or any server, with a custom base URL and API key](docs/openai-compatible-endpoint.md)
 - [iPhone app for a server behind an API key: llama.cpp --api-key, vLLM, LiteLLM bearer token](docs/server-api-key.md)
 - [iPhone app for plain http:// on your home network: LM Studio, Ollama, llama.cpp](docs/http-local-network.md)
 - [Self-signed certificate on your vLLM or llama.cpp server: connect from iPhone and iPad](docs/self-signed-certificate.md)
-- [Reach Ollama or LM Studio from your iPhone away from home: Tailscale, no open ports](docs/tailscale.md)
+- [Ollama on your iPhone away from home: do you need Tailscale?](docs/tailscale.md)
 - [iPhone app that waits for a slow model: request timeout up to 15 minutes for your server](docs/slow-server-timeout.md)
 - [One Mac mini as the AI for the whole family: Ollama at home, an app on every iPhone](docs/family-server.md)
 
@@ -48,9 +48,10 @@ Per server: [docker-model-runner](docs/works-with/docker-model-runner.md) · [ja
 
 ### Your own API key
 
-- [Bring your own API key (BYOK) app for iPhone and iPad: OpenRouter, Anthropic, DeepSeek and more, one-time purchase](docs/bring-your-own-api-key.md)
+- [Bring your own API key (BYOK) app for iPhone and iPad: OpenRouter, Anthropic, DeepSeek and more, a paid app you buy once](docs/bring-your-own-api-key.md)
 - [Use your own API key on iPhone: OpenRouter and compatible cloud APIs](docs/cloud-providers.md)
 - [OpenRouter on iPhone with a pasted key and a credit limit, no account sign-in](docs/openrouter-credit-limit.md)
+- [Pay per use instead of ChatGPT Plus or Claude Pro: an iPhone app for your own API key](docs/pay-per-use-instead-of-a-subscription.md)
 - [Switch models mid-conversation on iPhone: your server, API keys and on-device in one chat](docs/switch-models.md)
 
 Per provider: [anthropic](docs/works-with/anthropic.md) · [azure-openai](docs/works-with/azure-openai.md) · [cerebras](docs/works-with/cerebras.md) · [deepseek](docs/works-with/deepseek.md) · [fireworks](docs/works-with/fireworks.md) · [gemini](docs/works-with/gemini.md) · [groq](docs/works-with/groq.md) · [mistral](docs/works-with/mistral.md) · [openrouter](docs/works-with/openrouter.md) · [together-ai](docs/works-with/together-ai.md) · [xai](docs/works-with/xai.md)
@@ -59,29 +60,30 @@ Per provider: [anthropic](docs/works-with/anthropic.md) · [azure-openai](docs/w
 
 - [Run LLMs offline on iPhone and iPad: an app for GGUF and MLX models on your device](docs/on-device.md)
 - [Which local AI model can my iPhone run, and what app to use: models by iPhone and memory](docs/which-model-fits.md)
-- [Offline AI on an older iPhone or one without Apple Intelligence: iPhone 11, 12, 13, 14](docs/older-iphone.md)
+- [No Apple Intelligence on your iPhone 14, 13 or 12? An assistant that runs on the phone, offline](docs/older-iphone.md)
 - [Run Qwen VL on iPhone locally: ask about photos and documents offline with a vision model](docs/vision-on-device.md)
 - [ModelScope on iPhone: download Qwen, GGUF and MLX models when Hugging Face won't load](docs/modelscope.md)
 - [Chat with Apple Intelligence on iPhone, the Foundation Models chat app](docs/apple-intelligence.md)
+- [Apple Intelligence gets facts wrong in chat apps: is the model too small?](docs/apple-model-facts.md)
 
 ### Tools, files and privacy
 
 - [MCP client for iPhone and iPad: use remote MCP servers with your own API key or your own server](docs/mcp-client.md)
-- [Connect an MCP server to Vanta on iPhone: HTTPS, Streamable HTTP or SSE, and sign-in](docs/mcp.md)
-- [Use your MCP servers from iPhone with a model at home: HTTPS, Streamable HTTP, bearer token](docs/mcp-home-server.md)
-- [Chat with PDFs and photos on iPhone, privately, with your own model or API key](docs/files-and-pdfs.md)
+- [MCP client app for iPhone with a bearer token or custom header: connect a remote MCP server](docs/mcp.md)
+- [Use your Cline or Claude Desktop MCP servers from iPhone: they need HTTPS](docs/mcp-home-server.md)
+- [Chat with PDFs privately on iPhone with your own model: nothing uploaded](docs/files-and-pdfs.md)
 - [Ask questions about a PDF offline on iPhone, without uploading it anywhere](docs/pdf-offline.md)
-- [How to check an iPhone AI app keeps your chats out of analytics and model training](docs/check-app-privacy.md)
+- [Confidential notes on iPhone: an AI app where nothing leaves the phone, and how to check it](docs/check-app-privacy.md)
 
 ### Apps compared
 
 - [Vanta and 11 other iPhone AI apps compared: Ollama, API keys, offline models, MCP (2026)](docs/compare/README.md)
 - [Ollama and LM Studio apps for iPhone: which client to use (2026)](docs/compare/ollama-apps.md)
 - [Native iPhone apps for Open WebUI, instead of the Safari web app (2026)](docs/compare/open-webui-apps.md)
-- [BYOK apps for iPhone: AI chat apps for your own API key, no subscription (2026)](docs/compare/api-key-apps.md)
+- [BYOK apps for iPhone: use your own Gemini, OpenRouter, Groq or DeepSeek key, no subscription (2026)](docs/compare/api-key-apps.md)
 - [MCP clients for iPhone and iPad: apps that use remote MCP servers (2026)](docs/compare/mcp-clients.md)
-- [Apps to run LLMs offline on iPhone and iPad (2026)](docs/compare/offline-apps.md)
-- [Apps that answer questions about PDFs and photos offline on iPhone (2026)](docs/compare/offline-document-apps.md)
+- [Apps to run LLMs offline on iPhone and iPad: Vanta, PocketPal AI, Locally AI and Private LLM (2026)](docs/compare/offline-apps.md)
+- [Chat with PDFs offline on iPhone: Vanta, Noema, PocketPal AI and Private LLM compared (2026)](docs/compare/offline-document-apps.md)
 - [Private AI chat apps for iPhone with no account and no analytics (2026)](docs/compare/private-apps.md)
 
 ## Bugs and feature requests

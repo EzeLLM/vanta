@@ -32,6 +32,8 @@ Start with one model and one conversation. These guides explain how to connect i
 - [ModelScope downloads](https://vantaclient.app/docs/modelscope/) — download on-device models from ModelScope instead of Hugging Face.
 - [Cloud providers](https://vantaclient.app/docs/cloud-providers/) — bring an API key and connect an OpenAI-compatible endpoint.
 - [OpenRouter key with a credit limit](https://vantaclient.app/docs/openrouter-credit-limit/) — paste a key, no account sign-in.
+- [Pay per use instead of a subscription](https://vantaclient.app/docs/pay-per-use-instead-of-a-subscription/) — the subscription and the API are two bills.
+- [Apple model facts](https://vantaclient.app/docs/apple-model-facts/) — why Apple's on-device model gets facts wrong, and what to do.
 - [Switch models mid-chat](https://vantaclient.app/docs/switch-models/) — move one conversation between your server, keys and the phone.
 
 ## Add context and tools
